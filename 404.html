@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page introuvable — Elricsonn</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0f0b08">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext y='25' x='4' font-size='24' fill='%23d4a84b'%3E%E2%9C%A6%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Chemins absolus : cette page est servie à la place de n'importe quelle adresse absente. -->
+  <link rel="stylesheet" href="/ds/styles.css">
+  <style>
+    body {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: var(--sp-5);
+      padding: var(--sp-7) var(--sp-4);
+      text-align: center;
+      background-image: radial-gradient(ellipse at center, #1a130c 0%, var(--fond) 100%);
+      background-attachment: fixed;
+    }
+    .marque {
+      font-family: var(--font-orne);
+      font-weight: 700;
+      font-size: clamp(1.4rem, 6vw, 1.9rem);
+      letter-spacing: 0.2em;
+      margin-inline-end: -0.2em;
+      text-transform: uppercase;
+      color: var(--or);
+      text-shadow: var(--lueur-titre);
+    }
+    main { max-width: 34rem; display: flex; flex-direction: column; align-items: center; gap: var(--sp-4); }
+  </style>
+</head>
+<body>
+  <p class="ornement" aria-hidden="true">✦ ✦ ✦</p>
+  <main>
+    <h1 class="marque">Page introuvable</h1>
+    <p>Cette adresse ne mène nulle part : la page a été déplacée, ou n'a jamais existé.</p>
+    <a href="/" class="btn"><span><span aria-hidden="true">✦&nbsp;</span>Retour au portail</span></a>
+  </main>
+  <p class="ornement" aria-hidden="true">✦</p>
+</body>
+</html>
